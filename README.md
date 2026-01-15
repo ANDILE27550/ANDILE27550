@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I’m Andile 👋
 
-<!--
-**ANDILE27550/ANDILE27550** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I’m an entry-level Data Analyst with a strong focus on SQL and Excel.  
+I enjoy turning raw data into clear reports and dashboards that help businesses make better decisions.
 
-Here are some ideas to get you started:
+## Skills
+- SQL (MySQL): queries, joins, subqueries, CTEs
+- Excel: dashboards, pivot tables, formulas, charts
+- Data cleaning and reporting
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- 📊 Customer Orders SQL Project
+- 📈 SQL → Excel Sales Dashboard
+- 🛒 Sales & Revenue Analysis
+- 📉 Business Reporting Dashboard
+
+## Portfolio
+👉 Check out my repositories below to see my work.
+
+## Contact
+- Open to freelance opportunities
+
+
+
